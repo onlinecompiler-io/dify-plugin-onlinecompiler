@@ -26,7 +26,7 @@ The plugin needs Dify 1.10.0 or newer.
 ## Setup
 
 1. Sign in at [api.onlinecompiler.io](https://api.onlinecompiler.io/compilers/api-keys/?utm_source=dify) with Google or
-   email and copy the key shown on the API Keys page: every new account already has one. The key is free: the Free plan includes 100,000 runs a month, commercial use
+   email and copy the key shown on the API Keys page: every new account already has one. The key is free: the Free plan includes 50,000 runs a month, commercial use
    allowed, no credit card.
 2. In Dify, open **Plugins**, select **OnlineCompiler.io** and click **Authorize**.
 3. Paste the key and save.
@@ -133,7 +133,7 @@ draw charts with matplotlib, which appear in the chat as images.
 - Per run: 30 seconds, 512 MB of memory and 2 CPUs. Output and errors are each cut at 64 KB (`truncated` is then
   true). Source code up to 100,000 bytes and standard input up to 5 MB.
 - Each Run Code call counts as one run, and each test of a Run Tests call counts as one run, toward your plan's
-  monthly allowance. The Free plan has 100,000 runs a month; plans also limit runs per minute and how many tests one
+  monthly allowance. The Free plan has 50,000 runs a month; plans also limit runs per minute and how many tests one
   request may hold.
 
 Current values for your account: `GET https://api.onlinecompiler.io/api/usage/` with your key, and the defaults at
@@ -176,8 +176,8 @@ Build the package with the [Dify plugin CLI](https://github.com/langgenius/dify-
 binary `dify-plugin-<os>-<arch>`, often renamed to `dify`), from the folder above this one:
 
 ```bash
-dify plugin package ./dify-plugin-onlinecompiler -o onlinecompiler-0.0.2.difypkg
-unzip -l onlinecompiler-0.0.2.difypkg
+dify plugin package ./dify-plugin-onlinecompiler -o onlinecompiler-0.0.3.difypkg
+unzip -l onlinecompiler-0.0.3.difypkg
 ```
 
 The package holds `manifest.yaml`, `main.py`, `_onlinecompiler.py`, `provider/`, `tools/`, `_assets/icon.svg`,
@@ -189,7 +189,7 @@ out.
 - Documentation: https://onlinecompiler.io/docs
 - Compiler ids: https://onlinecompiler.io/docs/compilers
 - Run tests: https://onlinecompiler.io/docs/run-tests
-- API keys: https://api.onlinecompiler.io/compilers/api-keys/
+- API keys: https://api.onlinecompiler.io/compilers/api-keys/?utm_source=dify
 
 ## License
 

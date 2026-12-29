@@ -17,7 +17,7 @@ from typing import Any
 
 import requests
 
-VERSION = "0.0.2"
+VERSION = "0.0.3"
 API_BASE = "https://api.onlinecompiler.io"
 KEYS_URL = "https://api.onlinecompiler.io/compilers/api-keys/?utm_source=dify"
 USER_AGENT = f"onlinecompiler-dify/{VERSION}"
