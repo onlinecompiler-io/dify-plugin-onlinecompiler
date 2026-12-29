@@ -201,7 +201,7 @@ class TestTools:
         assert run_code == run_tests
         values = [option["value"] for option in run_code["options"]]
         assert values[0] == oc.DEFAULT_COMPILER == run_code["default"]
-        assert len(values) == 48
+        assert len(values) == 55
         assert not [v for v in values if v.endswith("-tests")]
 
     def test_checker_options(self):

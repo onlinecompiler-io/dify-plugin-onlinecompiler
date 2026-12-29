@@ -46,9 +46,15 @@ parameters:
       - value: "python-3.14-pandas2"
         label:
           en_US: "Python 3.14 (pandas 2)"
+      - value: "python-3.15"
+        label:
+          en_US: "Python 3.15"
       - value: "duckdb-1.5"
         label:
           en_US: "SQL (DuckDB 1.5)"
+      - value: "duckdb-2.0"
+        label:
+          en_US: "SQL (DuckDB 2.0)"
       - value: "gcc-15"
         label:
           en_US: "C (gcc 15)"
@@ -58,6 +64,9 @@ parameters:
       - value: "g++-15-cpp20"
         label:
           en_US: "C++20 (g++ 15)"
+      - value: "g++-15-cpp23"
+        label:
+          en_US: "C++23 (g++ 15)"
       - value: "openjdk-25"
         label:
           en_US: "Java 25"
@@ -70,6 +79,9 @@ parameters:
       - value: "php-8.5"
         label:
           en_US: "PHP 8.5"
+      - value: "php-8.6"
+        label:
+          en_US: "PHP 8.6"
       - value: "ruby-4.0"
         label:
           en_US: "Ruby 4.0"
@@ -79,15 +91,24 @@ parameters:
       - value: "go-1.26"
         label:
           en_US: "Go 1.26"
+      - value: "go-1.27"
+        label:
+          en_US: "Go 1.27"
       - value: "rust-1.93"
         label:
           en_US: "Rust 1.93"
+      - value: "rust-1.100"
+        label:
+          en_US: "Rust 1.100"
       - value: "typescript-deno"
         label:
           en_US: "TypeScript (Deno)"
       - value: "nodejs-24"
         label:
           en_US: "JavaScript (Node.js 24)"
+      - value: "nodejs-26"
+        label:
+          en_US: "JavaScript (Node.js 26)"
       - value: "sqlite-3"
         label:
           en_US: "SQL (SQLite 3)"

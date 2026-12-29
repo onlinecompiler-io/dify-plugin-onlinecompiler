@@ -125,7 +125,7 @@ draw charts with matplotlib, which appear in the chat as images.
 
 ## Limits
 
-- 46 languages, in 48 compiler ids with the `python-3.14-pandas2` and `g++-15-cpp20` variants. Python 3.14 comes
+- 46 languages, in 55 compiler ids: some languages have two versions, such as `python-3.14` and `python-3.15`. Python 3.14 comes
   with numpy, pandas, scipy, scikit-learn, matplotlib, seaborn, statsmodels, sympy, polars, nltk and more (see
   **List Compilers**).
 - The sandbox has **no network**: code cannot download packages or call other services, and nothing can be installed
